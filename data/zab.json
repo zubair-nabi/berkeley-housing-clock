@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-04T07:19:45Z",
+ "generated": "2026-12-08T00:32:44Z",
  "source": "https://berkeleyca.gov/your-government/boards-commissions/zoning-adjustments-board",
  "note": "Parsed from Berkeley's published ZAB agenda PDFs. Case numbers and addresses are extracted text, not a City data feed.",
  "meetings": [
   {
    "date": "2026-12-10",
-   "url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-agendas/2026-12-10_%20ZAB_Agenda.pdf",
+   "url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-agendas/2026-12-10_%20ZAB_Agenda_0.pdf",
    "cases": [
     "ZP2026-0033",
     "ZP2026-0008",
